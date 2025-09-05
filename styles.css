@@ -1,0 +1,74 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+header {
+  margin-left: 42px;
+  margin-top: 47px;
+  cursor: pointer;
+  margin-bottom: 177px;
+}
+
+.link {
+  margin-right: 32px;
+}
+
+.hb {
+  background: #00be29;
+  width: 124px;
+  height: 51px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+
+  color: white;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+div {
+  margin-bottom: 2000px;
+  display: inline-block;
+  margin-left: 84px;
+}
+
+
+
+h1 {
+  font-weight: 700px;
+  font-size: 62px;
+  line-height: 82px;
+  letter-spacing: 0.6px;
+  width: 582px;
+  height: 164px;
+  color: #161a49;
+}
+
+p {
+  width: 493px;
+  height: 99px;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 33px;
+  letter-spacing: 0.5px;
+  color: #4b505a;
+  margin-top: 47px;
+    margin-bottom: 55px;
+}
+
+img{
+    width: 595.18px;
+    height: 500px;
+padding-left: 121px;
+
+}
+
+#leiamais {
+  color: #00be29;
+  margin-top: 90px;
+  cursor: pointer;
+}
+
